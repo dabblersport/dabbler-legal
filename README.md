@@ -10,7 +10,7 @@ This Privacy Policy describes how **Dabbler** ("we", "us", or "our") collects, u
 
 - App name: **Dabbler**
 - Developer: **Moataz Mustapha** (individual developer)
-- Contact email: **dabbler.sport@gmail.com**
+- Contact email: **support@dabbler.pro**
 
 ## 2. Information we collect
 
@@ -55,7 +55,7 @@ We keep your information only as long as necessary to provide the App and for le
 You can request deletion of your account and associated data by:
 
 - Using the in-app "Delete account" option (if available), or
-- Contacting us at **dabbler.sport@gmail.com**.
+- Contacting us at **support@dabbler.pro**.
 
 After your request, we will delete or anonymize your data where legally and technically possible.
 
@@ -75,7 +75,7 @@ Depending on your location, you may have rights to:
 - Request correction of inaccurate information.
 - Request deletion of your data, subject to legal retention requirements.
 
-To exercise these rights, contact us at **dabbler.sport@gmail.com**.
+To exercise these rights, contact us at **support@dabbler.pro**.
 
 ## 11. Changes to this policy
 
@@ -83,4 +83,4 @@ We may update this Privacy Policy from time to time. We will update the "Last up
 
 ---
 
-If you have questions about this Privacy Policy, contact us at **dabbler.sport@gmail.com**.
+If you have questions about this Privacy Policy, contact us at **support@dabbler.pro**.
